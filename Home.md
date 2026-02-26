@@ -2,8 +2,7 @@ Welcome to the Argonium wiki!
 
 # What is Argonium?
 Argonium is a sample project for [VizUTM](https://github.com/KU-USL/VizUTM) based on the Argon UTM backend. The application itself is meant for Air Traffic Controllers (ATCs) and UAS Service Suppliers (USS). It allows them to visualize and observe a digital twin of their airspace. They can freely roam around and select the digital twins to learn more information.  
-
-<alt="UTMDigitalTwinsUI" src="https://github.com/user-attachments/assets/1e304146-1aff-40b2-bc61-939db3331825" />
+<img alt="UTMDigitalTwinsUI" src="https://github.com/user-attachments/assets/1e304146-1aff-40b2-bc61-939db3331825" />
 
 ## Where to Start
 ### Explorers
@@ -24,7 +23,7 @@ Clone the repo and check out the project from Unity Editor. Play the project in 
 Argonium supports both controller (Xbox and Xbox-based) as well as keyboard and mouse as input schemes. 
 ### Controller
 The controller utilizes the crosshair in the center of the screen to determine what will be selected. It cannot interact with the UI in the main experience. Controller does not currently support an on-screen keyboard; Settings cannot be configured via the controller alone. 
-<alt="ControlScheme" src="https://github.com/user-attachments/assets/ed46b663-235d-4492-b2a2-3d4101ee3695" />
+<img alt="ControlScheme" src="https://github.com/user-attachments/assets/ed46b663-235d-4492-b2a2-3d4101ee3695" />
 
 ### Keyboard and Mouse
 With keyboard and mouse, you are free to hover over any object with the cursor and left-click to select. The crosshair can be ignored. 
@@ -37,3 +36,4 @@ With keyboard and mouse, you are free to hover over any object with the cursor a
 - **R:** Toggle RID Hitbox
 - **F:** Toggle Flight Declaration Hitbox 
 - **G:** Toggle Geofence Hitbox
+
