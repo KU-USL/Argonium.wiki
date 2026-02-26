@@ -6,7 +6,7 @@ Argonium is a sample project for [VizUTM](https://github.com/KU-USL/VizUTM) base
 
 ## Where to Start
 ### Explorers
-Simply want to check out what's up? Download and extract the build, and run the `.exe`. Use either a controller or keyboard/mouse (See below for Controls). 
+If you just want to try the application yourself, check out the guide on [[using Argonium|Using Argonium]].
 
 ### Developers
 Clone the repo and check out the project from Unity Editor. Play the project in the editor to explore. (Documentation and Wiki coming soon). 
@@ -18,22 +18,4 @@ Clone the repo and check out the project from Unity Editor. Play the project in 
 - **Cesium OSM:** Visualize basic 3D structures in areas without Google 3D Tile coverage (Feature from Cesium)
 - **UTM Digital Twins:** Visualize Geofences, Flight Declarations, and RID. (Cache Mode has no RID data or simulation)
 - **Info Panel:** Hover and select an item to learn more information about it.
-
-## Controls
-Argonium supports both controller (Xbox and Xbox-based) as well as keyboard and mouse as input schemes. 
-### Controller
-The controller utilizes the crosshair in the center of the screen to determine what will be selected. It cannot interact with the UI in the main experience. Controller does not currently support an on-screen keyboard; Settings cannot be configured via the controller alone. 
-<img alt="ControlScheme" src="https://github.com/user-attachments/assets/ed46b663-235d-4492-b2a2-3d4101ee3695" />
-
-### Keyboard and Mouse
-With keyboard and mouse, you are free to hover over any object with the cursor and left-click to select. The crosshair can be ignored. 
-- **WASD:** Move
-- **Q:** Fly Down
-- **E:** Fly Up
-- **Right-Click and Drag:** Camera Look
-- **Left-Click:** Select
-- **I:** Info Panel
-- **R:** Toggle RID Hitbox
-- **F:** Toggle Flight Declaration Hitbox 
-- **G:** Toggle Geofence Hitbox
 
