@@ -1,7 +1,9 @@
 # Obtaining the Application
+Argonium was made with Unity 2022. Support for other versions is not guaranteed. 
+
 Versions of the build can be obtained from the [releases](https://github.com/KU-USL/Argonium/releases). 
 
-You can obtain a build with the latest commits or for a different platform by downloading the Unity Project.
+You can obtain a build with the latest commits or for a different platform by downloading the Unity Project. 
  
 # Controls
 Argonium supports both controller (Xbox and Xbox-based) as well as keyboard and mouse as input schemes. 
