@@ -1,9 +1,9 @@
 # Application Structure
 Argonium consists of four Unity scenes:
-1. [[Main Menu|Argonium Design and Implementation# Main Menu]]
-2. [[Settings|Argonium Design and Implementation# Settings]]
-3. [[Runtime|Argonium Design and Implementation# Runtime]]
-4. [[Credits|Argonium Design and Implementation# Credits]]
+1. [Main Menu](#main-menu)
+2. [Settings](#settings)
+3. [Runtime](#runtime)
+4. [Credits](#credits)
 
 Each of these scenes are discussed in detail.
 
