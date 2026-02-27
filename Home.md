@@ -9,7 +9,7 @@ Argonium is a sample project for [VizUTM](https://github.com/KU-USL/VizUTM) base
 If you just want to try the application yourself, check out the guide on [[using Argonium|Using Argonium]].
 
 ### Developers
-Clone the repo and check out the project from Unity Editor. Play the project in the editor to explore. (Documentation and Wiki coming soon). 
+Clone the repo and check out the project from Unity Editor. Play the project in the editor to explore.
 
 ## Features
 - **Free Roam:** Fly around to any location in the world (Feature from Cesium)
